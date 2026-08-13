@@ -1,6 +1,6 @@
 # Body Fitness Website
 
-![Body Fitness Website](images/img4.png)
+![Body Fitness Website](images/body%20fitness%20ss.png)
 
 ## Project Description
 
@@ -13,13 +13,3 @@ This project demonstrates a simple responsive design approach for showcasing fit
 - `project.html` — main page structure and content
 - `style.css` — styling for layout, colors, and components
 - `images/` — project graphics and icons
-
-## How to Use
-
-1. Open `project.html` in your web browser.
-2. Review the hero section, service offerings, membership plans, and testimonials.
-
-## Notes
-
-- The image above is included from `images/img1.jpeg`.
-- You can update the text and images to customize the website for your brand.
