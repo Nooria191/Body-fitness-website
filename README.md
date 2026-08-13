@@ -1,6 +1,6 @@
 # Body Fitness Website
 
-![Body Fitness Website](images/img1.jpeg)
+![Body Fitness Website](images/img4.png)
 
 ## Project Description
 
